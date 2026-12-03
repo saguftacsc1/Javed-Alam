@@ -1,0 +1,6 @@
+{
+  "name": "Aadhaar Center Pro",
+  "description": "Offline daily work register, automatic fee management, reporting, and local SQLite backup app for personal Aadhaar Center operators in English and Hindi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
